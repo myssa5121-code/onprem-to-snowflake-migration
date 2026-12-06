@@ -1,0 +1,4 @@
+.env
+*.db
+quarantine_*.csv
+__pycache__/
